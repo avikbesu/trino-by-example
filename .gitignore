@@ -21,4 +21,4 @@ bin
 opa
 minio/data
 out.json
-
+tmp/

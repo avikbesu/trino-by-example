@@ -224,7 +224,7 @@ CREATE DATABASE finance;
 
 DROP TABLE IF EXISTS finance.activity;
 
-#Using spark delta generated manifest
+-- Using spark delta generated manifest
 CREATE EXTERNAL TABLE finance.activity(
     account string,
     txn_id string,
@@ -513,7 +513,7 @@ Go to the screen to add a new database http://localhost:9000/databaseview/add an
 |SQLAlchemy URI| trino://admin:password@coordinator:8443/hive |
 |Impersonate the logged on user| enable it                                    |
 |Secure Extra| {"connect_args": {"verify": false}}          |
-|Security| Paste content of ca.crt and trino.crt ```cat certs/ca.crt certs/trino.crt|pbcopy```       |
+|Security| Paste content of ca.crt and trino.crt ```cat certs/ca.crt certs/trino.crt | xclip -selection clipboard```       |
 
 Click Test Connection to verify the configuration is ok. Once configured, open http://localhost:9000/superset/sqllab
 and execute 
